@@ -10,6 +10,8 @@ Qué se construyó, cuántos hallazgos había al inicio, cuántos quedan y qué 
 Diagrama de etapas (pruebas → SAST → contenedor → DAST → secretos → compuerta) y disparadores.
 Enlace a la versión final de `.github/workflows/devsecops.yml` y a la corrida aprobada.
 
+/workspaces/cenfopay-devsecops/.github/workflows/devsecops.yml
+
 ## 3. Comparativo antes vs. después
 Inserta `docs/comparativo.md` (generado con `tools/comparar_reportes.py`) y comenta los cambios más relevantes.
 
