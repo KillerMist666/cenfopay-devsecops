@@ -33,7 +33,7 @@
 ## 4. Riesgos residuales (lo que queda abierto después de corregir)
 | # | Riesgo | Origen (hallazgo/huella) | Por qué no se corrige ahora | Control compensatorio | Dueño | Revisión |
 |---|--------|--------------------------|-----------------------------|-----------------------|-------|----------|
-| 1 | | | | | | |
+| 1 |        |                          |                             |                       |       | |
 
 ## 5. Excepciones aprobadas
 | Herramienta | ID | Justificación | Responsable | Vence |
